@@ -1,0 +1,143 @@
+@import "tailwindcss";
+
+@plugin "daisyui" {
+  logs: false;
+}
+
+/* One custom light theme, built from the design tokens in docs/SPEC.md section 3. */
+@plugin "daisyui/theme" {
+  name: "bazardor";
+  default: true;
+  color-scheme: light;
+
+  /* Surface / soft box / border / text */
+  --color-base-100: #fafcfa;
+  --color-base-200: #f0f5f0;
+  --color-base-300: #e1e8e1;
+  --color-base-content: #1d271f;
+
+  /* Primary */
+  --color-primary: #05893e;
+  --color-primary-content: #f3fbf4;
+
+  /* Ghost / outline hover */
+  --color-secondary: #dadeda;
+  --color-secondary-content: #1d271f;
+
+  --color-accent: #047f39;
+  --color-accent-content: #f3fbf4;
+
+  --color-neutral: #1d271f;
+  --color-neutral-content: #f3fbf4;
+
+  /* Green / Red */
+  --color-success: #1a9951;
+  --color-success-content: #f3fbf4;
+  --color-error: #d03739;
+  --color-error-content: #f3fbf4;
+
+  --color-info: #05893e;
+  --color-info-content: #f3fbf4;
+  --color-warning: #d03739;
+  --color-warning-content: #f3fbf4;
+
+  /* Radii: buttons/inputs 8px, cards 16px */
+  --radius-selector: 0.5rem;
+  --radius-field: 0.5rem;
+  --radius-box: 1rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+/* Extra tokens used directly in Tailwind classes (bg-page, text-ink, ...). */
+@theme {
+  --color-page: #f0f5f0;
+  --color-surface: #fafcfa;
+  --color-line: #e1e8e1;
+  --color-ink: #1d271f;
+  --color-brand: #05893e;
+  --color-brand-border: #047f39;
+  --color-brand-hover: #047c37;
+  --color-on-brand: #f3fbf4;
+  --color-ghost-hover: #dadeda;
+  --color-ghost-border: #ccd0cc;
+  --color-link-hover: #02642b;
+  --color-up: #1a9951;
+  --color-down: #d03739;
+  --color-soft: #f0f5f0;
+
+  --font-sans: var(--font-hind), "Hind Siliguri", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-page);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+/* daisyUI button/input height = 40px (small = 32px). */
+.btn {
+  min-height: 40px;
+  padding-left: 16px;
+  padding-right: 16px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.btn-sm {
+  min-height: 32px;
+  font-size: 12px;
+}
+
+@media (min-width: 640px) {
+  .btn-md {
+    min-height: 40px;
+    font-size: 14px;
+  }
+}
+
+.input {
+  min-height: 40px;
+  font-size: 14px;
+}
+
+/* Infinite ticker: the list is rendered twice and animated to -50%,
+   so it moves left with no jump. */
+@keyframes ticker-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.ticker-track {
+  animation: ticker-scroll 45s linear infinite;
+}
+
+.ticker:hover .ticker-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track {
+    animation: none;
+  }
+}
+
+/* Category chips scroll sideways on small screens without a page scrollbar. */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
