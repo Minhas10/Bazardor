@@ -95,7 +95,7 @@ export default function UserArea() {
       >
         <UserAvatar user={user} size={36} />
         <span className="hidden text-sm font-medium sm:inline">{firstName}</span>
-        <span aria-hidden="true" className="text-xs text-ink/60">
+        <span aria-hidden="true" className="text-xs text-ink/70">
           ▾
         </span>
       </button>
@@ -107,7 +107,7 @@ export default function UserArea() {
         >
           <div className="px-2 py-2">
             <p className="text-sm font-semibold">{user.name}</p>
-            <p className="text-xs text-ink/60">{user.email}</p>
+            <p className="text-xs text-ink/70">{user.email}</p>
           </div>
 
           <Link

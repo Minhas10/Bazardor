@@ -20,7 +20,7 @@ export default async function Header() {
           </span>
           <span className="flex flex-col leading-tight">
             <span className="text-xl font-bold">বাজার দর</span>
-            <span className="text-xs text-ink/60">
+            <span className="text-xs text-ink/70 max-[359px]:hidden">
               {formatBnDate(new Date())}
             </span>
           </span>

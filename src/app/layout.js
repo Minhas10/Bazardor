@@ -27,11 +27,19 @@ export default function RootLayout({ children }) {
   return (
     <html lang="bn" className={`${hind.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col font-sans">
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-lg focus:border focus:border-brand-border focus:bg-brand focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-on-brand"
+        >
+          মূল কন্টেন্টে যান
+        </a>
         <Header />
         <Suspense fallback={<TickerSkeleton />}>
           <Ticker />
         </Suspense>
-        <main className="flex-1 pt-6 pb-12">{children}</main>
+        <main id="main-content" className="flex-1 pt-6 pb-12">
+          {children}
+        </main>
         <Footer />
         <ToasterProvider />
         <Suspense fallback={null}>

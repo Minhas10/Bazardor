@@ -22,7 +22,7 @@ export default function ProductCard({ product }) {
           <span className="text-base font-semibold leading-snug">
             {product.nameBn}
           </span>
-          <span className="text-xs text-ink/60">
+          <span className="text-xs text-ink/70">
             প্রতি {unitLabel(product.unit)}
           </span>
         </span>

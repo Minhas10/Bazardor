@@ -32,7 +32,7 @@ export default async function CategoryPage({ params }) {
         </span>
         <div className="flex flex-col gap-1">
           <h1 className="text-2xl font-bold">{category.nameBn}</h1>
-          <p className="text-sm text-ink/60">
+          <p className="text-sm text-ink/70">
             {toBnNumber(products.length)}টি পণ্যের আজকের দাম ও পরিবর্তন
           </p>
         </div>

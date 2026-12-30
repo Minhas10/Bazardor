@@ -123,12 +123,19 @@ body {
   animation: ticker-scroll 45s linear infinite;
 }
 
-.ticker:hover .ticker-track {
+.ticker:hover .ticker-track,
+.ticker:focus-within .ticker-track {
   animation-play-state: paused;
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
   .ticker-track {
+    animation: none;
+  }
+  .animate-pulse {
     animation: none;
   }
 }

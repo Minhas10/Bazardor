@@ -14,7 +14,7 @@ export default function SortControl({ value, onChange, id = "sort" }) {
           id={id}
           value={value}
           onChange={(event) => onChange(event.target.value)}
-          className="h-10 appearance-none rounded-lg border border-[#1d271f33] bg-surface py-0 pr-9 pl-3 text-sm text-ink outline-none focus:border-brand"
+          className="h-10 appearance-none rounded-lg border border-[#1d271f33] bg-surface py-0 pr-9 pl-3 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/30"
         >
           {SORT_OPTIONS.map((option) => (
             <option key={option.key} value={option.key}>

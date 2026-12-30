@@ -39,7 +39,7 @@ function SummaryBox({ label, value, color, note }) {
       <span className="text-2xl font-bold" style={{ color }}>
         {value}
       </span>
-      <span className="text-xs text-ink/60">{note}</span>
+      <span className="text-xs text-ink/70">{note}</span>
     </div>
   );
 }
@@ -124,7 +124,7 @@ export default async function ProductPage({ params }) {
           <span className="text-[30px] leading-none font-bold">
             {toBnNumber(product.today)}
           </span>
-          <span className="text-xs text-ink/60">টাকা / {unit}</span>
+          <span className="text-xs text-ink/70">টাকা / {unit}</span>
           <span
             className="text-sm font-semibold"
             style={{ color: PRICE_COLORS[product.change.dir] }}
@@ -164,7 +164,12 @@ export default async function ProductPage({ params }) {
           <h2 className="text-lg font-bold">বাজারভিত্তিক আজকের দাম</h2>
 
           {/* Only the table scrolls sideways on mobile */}
-          <div className="overflow-x-auto rounded-xl border border-line">
+          <div
+            tabIndex={0}
+            role="region"
+            aria-label="বাজারভিত্তিক দামের টেবিল"
+            className="overflow-x-auto rounded-xl border border-line"
+          >
             <table className="w-full min-w-[560px] border-collapse text-sm">
               <thead>
                 <tr className="border-b border-line bg-soft text-left">

@@ -48,6 +48,7 @@ export default async function Ticker() {
       className="ticker overflow-hidden border-b border-line bg-surface"
       role="region"
       aria-label="আজকের দামের পরিবর্তন"
+      tabIndex={0} // keyboard users can focus it to pause the animation
     >
       <div className="ticker-track flex w-max">
         {row(false)}

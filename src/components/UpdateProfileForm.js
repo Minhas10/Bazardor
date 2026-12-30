@@ -56,7 +56,7 @@ export default function UpdateProfileForm({ initialName }) {
           value={name}
           onChange={(event) => setName(event.target.value)}
           aria-invalid={Boolean(error)}
-          className="input w-full rounded-lg border border-[#1d271f33] bg-surface px-3 outline-none focus:border-brand"
+          className="input w-full rounded-lg border border-[#1d271f33] bg-surface px-3 outline-none focus:border-brand focus:ring-2 focus:ring-brand/30"
         />
         {error && <p className="text-xs text-down">{error}</p>}
       </div>

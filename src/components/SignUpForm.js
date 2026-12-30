@@ -146,7 +146,7 @@ export default function SignUpForm() {
             value={field.value}
             onChange={(event) => field.setValue(event.target.value)}
             aria-invalid={Boolean(field.error)}
-            className="input w-full rounded-lg border border-[#1d271f33] bg-surface px-3 outline-none focus:border-brand"
+            className="input w-full rounded-lg border border-[#1d271f33] bg-surface px-3 outline-none focus:border-brand focus:ring-2 focus:ring-brand/30"
           />
           {field.error && <p className="text-xs text-down">{field.error}</p>}
         </div>
@@ -163,7 +163,7 @@ export default function SignUpForm() {
         অ্যাকাউন্ট তৈরি করুন
       </button>
 
-      <div className="flex items-center gap-3 text-xs text-ink/50">
+      <div className="flex items-center gap-3 text-xs text-ink/70">
         <span className="h-px flex-1 bg-line" />
         অথবা
         <span className="h-px flex-1 bg-line" />

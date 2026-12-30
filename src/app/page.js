@@ -9,7 +9,7 @@ function Hero() {
     <section className="rounded-3xl border border-line bg-surface px-6 py-10 md:min-h-[283px]">
       <div className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
         <div className="flex flex-col items-start gap-4">
-          <span className="rounded-full bg-brand/10 px-3 py-1 text-sm font-medium text-brand">
+          <span className="rounded-full bg-brand/10 px-3 py-1 text-sm font-medium text-link-hover">
             {formatBnDate(new Date())}
           </span>
 
