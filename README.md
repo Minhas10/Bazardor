@@ -76,7 +76,7 @@ fine with just `MONGODB_URI`, `BETTER_AUTH_SECRET` and `BETTER_AUTH_URL`.
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Open [https://bazardor-seven-sage.vercel.app](https://bazardor-seven-sage.vercel.app).
 
 ## Scripts
 
